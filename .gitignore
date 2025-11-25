@@ -1,0 +1,47 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+build/
+.ios/
+.android/
+ios/
+android/
+macos/
+windows/
+linux/
+web/
+coverage/
+**/Generated.xcconfig
+**/Pods/
+**/*.lock
+
+# VS Code / IntelliJ
+.vscode/
+.idea/
+*.iml
+
+# Swift/Objective-C
+*.xcworkspace/
+*.xcodeproj/
+DerivedData/
+
+# Android
+*.keystore
+*.jks
+local.properties
+
+# Logs & Reports
+*.log
+
+# Supabase & Environment
+env/
+.env
+.env.*
+.supabase/
+supabase/.temp/
+
+# Misc
+*.DS_Store
