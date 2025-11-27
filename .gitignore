@@ -1,0 +1,45 @@
+# Flutter/Dart/Pub related
+**/doc/api/
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+flutter_*.png
+.generated/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code related
+.vscode/
+.history/
+
+# Misc
+.DS_Store
+.melody/
+Thumbs.db
+*.swp
+*.log
+
+# Coverage
+coverage/
+
+# Android related
+android/.gradle/
+android/captures/
+android/app/key.properties
+android/local.properties
+
+# iOS/macOS related
+ios/Flutter/Generated.xcconfig
+ios/Flutter/App.framework
+ios/ServiceDefinitions.json
+ios/Runner/GeneratedPluginRegistrant.*
+macos/Flutter/GeneratedPluginRegistrant.swift
+
+# Web
+lib/generated_plugin_registrant.dart
